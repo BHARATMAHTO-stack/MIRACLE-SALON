@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miracle Beauty Salon Narhe | Professional Hair, Skin & Bridal</title>
+    <meta name="description" content="Miracle Beauty Salon in Narhe, Pune. 15+ years of experience offering premium haircuts, skincare, facials, and bridal makeup. Book your appointment now!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS (via CDN with configuration) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        salon: {
+                            50: '#fdfbf7',   // Background
+                            100: '#f2ebe5',  // Secondary / Cards
+                            200: '#e5d9ce',  // Borders
+                            300: '#d7c4b4',
+                            400: '#cfae91',  // Accent / Buttons / Icons
+                            500: '#b99677',  // Accent Hover
+                            800: '#5a4a42',  // Light Text
+                            900: '#3a2d27',  // Dark Text / Headings
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-salon-50 text-salon-900 antialiased overflow-x-hidden selection:bg-salon-400 selection:text-white">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-serif text-2xl font-bold tracking-wide text-salon-900">
+                        Miracle <span class="text-salon-400 font-light italic">Salon</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-salon-900 hover:text-salon-400 transition-colors duration-200 text-sm font-medium tracking-wide uppercase">Home</a>
+                    <a href="#services" class="text-salon-900 hover:text-salon-400 transition-colors duration-200 text-sm font-medium tracking-wide uppercase">Services</a>
+                    <a href="#about" class="text-salon-900 hover:text-salon-400 transition-colors duration-200 text-sm font-medium tracking-wide uppercase">About Us</a>
+                    <a href="#portfolio" class="text-salon-900 hover:text-salon-400 transition-colors duration-200 text-sm font-medium tracking-wide uppercase">Gallery</a>
+                    <a href="#contact" class="text-salon-900 hover:text-salon-400 transition-colors duration-200 text-sm font-medium tracking-wide uppercase">Contact</a>
+                    <a href="https://wa.me/9107887881301" target="_blank" class="bg-salon-400 hover:bg-salon-500 text-white px-5 py-2.5 rounded-full transition-all duration-300 shadow-md hover:shadow-lg flex items-center gap-2 text-sm font-medium">
+                        <i class="fab fa-whatsapp text-lg"></i> Book Now
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-salon-900 hover:text-salon-400 focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-salon-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#home" class="block px-3 py-3 text-salon-900 hover:bg-salon-50 hover:text-salon-400 rounded-md text-base font-medium transition duration-150">Home</a>
+                <a href="#services" class="block px-3 py-3 text-salon-900 hover:bg-salon-50 hover:text-salon-400 rounded-md text-base font-medium transition duration-150">Services</a>
+                <a href="#about" class="block px-3 py-3 text-salon-900 hover:bg-salon-50 hover:text-salon-400 rounded-md text-base font-medium transition duration-150">About Us</a>
+                <a href="#portfolio" class="block px-3 py-3 text-salon-900 hover:bg-salon-50 hover:text-salon-400 rounded-md text-base font-medium transition duration-150">Gallery</a>
+                <a href="#contact" class="block px-3 py-3 text-salon-900 hover:bg-salon-50 hover:text-salon-400 rounded-md text-base font-medium transition duration-150">Contact</a>
+                <a href="https://wa.me/9107887881301" target="_blank" class="mt-4 w-full bg-salon-400 text-white px-3 py-3 rounded-md flex justify-center items-center gap-2 text-base font-medium shadow-md">
+                    <i class="fab fa-whatsapp text-xl"></i> Book Appointment
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen min-h-[600px] flex items-center justify-center pt-20">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=2000" alt="Beautiful Salon Interior" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto fade-up">
+            <span class="block text-salon-400 font-medium tracking-[0.2em] uppercase mb-4 text-sm md:text-base">Experience Luxury in Narhe</span>
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl text-white mb-6 leading-tight">Unveil Your True <span class="italic text-salon-300">Beauty</span></h1>
+            <p class="text-white/90 text-lg md:text-xl font-light mb-10 max-w-2xl mx-auto leading-relaxed">With over 15 years of expertise, Miracle Beauty Salon is your premier destination for personalized hair, skin, and bridal services.</p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="https://wa.me/9107887881301" target="_blank" class="bg-salon-400 hover:bg-salon-500 text-white px-8 py-4 rounded-full font-medium transition-all duration-300 transform hover:scale-105 shadow-[0_10px_30px_rgba(207,174,145,0.4)] flex items-center gap-3 w-full sm:w-auto justify-center text-lg">
+                    <i class="fab fa-whatsapp text-2xl"></i> Book on WhatsApp
+                </a>
+                <a href="#services" class="border flex items-center justify-center border-white/40 text-white hover:bg-white hover:text-salon-900 px-8 py-4 rounded-full font-medium transition-all duration-300 w-full sm:w-auto text-lg backdrop-blur-sm">
+                    View Services
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce cursor-pointer opacity-70 hover:opacity-100 transition-opacity">
+            <a href="#services" class="text-white flex flex-col items-center gap-2">
+                <span class="text-xs uppercase tracking-widest font-light">Scroll Down</span>
+                <i class="fas fa-chevron-down block"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-salon-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center md:text-left mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6 fade-up">
+                <div>
+                    <span class="text-salon-400 font-medium tracking-wider uppercase text-sm mb-2 block">What We Offer</span>
+                    <h2 class="font-serif text-4xl md:text-5xl text-salon-900">Premium <span class="italic">Services</span></h2>
+                </div>
+                <p class="text-salon-800 max-w-md font-light leading-relaxed">Tailored beauty treatments designed to revitalize your appearance and boost your confidence.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Haircare -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] transition-all duration-500 transform hover:-translate-y-2 fade-up">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&q=80&w=800" alt="Haircare Services" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-500"></div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm w-10 h-10 rounded-full flex items-center justify-center text-salon-400 shadow-sm">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-salon-900 mb-3">Hair Styling</h3>
+                        <p class="text-salon-800 font-light mb-6 leading-relaxed line-clamp-3">Expert hair coloring, keratin treatments, deep conditioning, and precision haircuts tailored to your facial structure.</p>
+                        <a href="https://wa.me/9107887881301?text=Hi,%20I%20want%20to%20book%20a%20Hair%20Styling%20service." target="_blank" class="text-salon-400 font-medium hover:text-salon-500 transition-colors inline-flex items-center gap-2 group-hover:gap-3 group-hover:translate-x-1 duration-300">
+                            Book Now <i class="fas fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Skincare -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] transition-all duration-500 transform hover:-translate-y-2 fade-up" style="transition-delay: 100ms;">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=800" alt="Skincare Services" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-500"></div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm w-10 h-10 rounded-full flex items-center justify-center text-salon-400 shadow-sm">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-salon-900 mb-3">Skin Treatments</h3>
+                        <p class="text-salon-800 font-light mb-6 leading-relaxed line-clamp-3">Rejuvenating therapies, deep cleansing, anti-aging solutions, and glowing skin treatments using premium products.</p>
+                        <a href="https://wa.me/9107887881301?text=Hi,%20I%20want%20to%20book%20a%20Skin%20Treatment." target="_blank" class="text-salon-400 font-medium hover:text-salon-500 transition-colors inline-flex items-center gap-2 group-hover:gap-3 group-hover:translate-x-1 duration-300">
+                            Book Now <i class="fas fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Facials -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] transition-all duration-500 transform hover:-translate-y-2 fade-up" style="transition-delay: 200ms;">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=800" alt="Facial Services" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-500"></div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm w-10 h-10 rounded-full flex items-center justify-center text-salon-400 shadow-sm">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-salon-900 mb-3">Luxury Facials</h3>
+                        <p class="text-salon-800 font-light mb-6 leading-relaxed line-clamp-3">Customized luxury facials that deeply nourish, hydrate, and restore your skin's natural luminance and youth.</p>
+                        <a href="https://wa.me/9107887881301?text=Hi,%20I%20want%20to%20book%20a%20Luxury%20Facial." target="_blank" class="text-salon-400 font-medium hover:text-salon-500 transition-colors inline-flex items-center gap-2 group-hover:gap-3 group-hover:translate-x-1 duration-300">
+                            Book Now <i class="fas fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Bridal -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] transition-all duration-500 transform hover:-translate-y-2 fade-up" style="transition-delay: 300ms;">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&q=80&w=800" alt="Bridal Makeup" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors duration-500"></div>
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm w-10 h-10 rounded-full flex items-center justify-center text-salon-400 shadow-sm">
+                            <i class="fas fa-ring"></i>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-salon-900 mb-3">Bridal Makeup</h3>
+                        <p class="text-salon-800 font-light mb-6 leading-relaxed line-clamp-3">Flawless HD/Airbrush makeup, elegant hairstyles, and comprehensive pre-bridal packages for your special day.</p>
+                        <a href="https://wa.me/9107887881301?text=Hi,%20I%20want%20to%20book%20Bridal%20Makeup%20Services." target="_blank" class="text-salon-400 font-medium hover:text-salon-500 transition-colors inline-flex items-center gap-2 group-hover:gap-3 group-hover:translate-x-1 duration-300">
+                            Book Now <i class="fas fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 fade-up">
+                <a href="https://wa.me/9107887881301" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 border border-salon-400 text-salon-400 hover:bg-salon-400 hover:text-white rounded-full transition-colors duration-300 font-medium">
+                    View All Services & Pricing
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Image Side -->
+                <div class="w-full lg:w-1/2 relative fade-up">
+                    <div class="relative z-10 rounded-2xl overflow-hidden aspect-[4/5] shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&q=80&w=1000" alt="Our Salon Interior" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Decorative Elements -->
+                    <div class="absolute -bottom-8 -left-8 w-48 h-48 bg-salon-100 rounded-full -z-10"></div>
+                    <div class="absolute -top-8 -right-8 w-64 h-64 border border-salon-300 rounded-full -z-10"></div>
+                    
+                    <!-- Experience Card -->
+                    <div class="absolute bottom-10 -right-4 md:-right-10 bg-white p-6 rounded-xl shadow-xl z-20 animate-float border-l-4 border-salon-400">
+                        <div class="flex items-center gap-4">
+                            <span class="text-4xl font-serif text-salon-400">15+</span>
+                            <div class="text-sm font-medium text-salon-900 leading-tight">
+                                Years of <br> <span class="text-salon-500 font-light">Experience</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Text Side -->
+                <div class="w-full lg:w-1/2 fade-up" style="transition-delay: 200ms;">
+                    <span class="text-salon-400 font-medium tracking-wider uppercase text-sm mb-3 block">Discover Our Story</span>
+                    <h2 class="font-serif text-4xl md:text-5xl text-salon-900 mb-6 leading-tight">Your Trusted Beauty Haven in <span class="italic text-salon-400">Narhe</span></h2>
+                    <p class="text-salon-800 font-light leading-relaxed mb-6 text-lg">
+                        Welcome to Miracle Beauty Salon, where beauty meets perfection. For over 15 years, we have been dedicating our passion to enhancing your natural beauty. Located conveniently in Narhe, serving nearby areas like Nanded City, we hold a stellar reputation for premium services and unparalleled customer care.
+                    </p>
+                    <p class="text-salon-800 font-light leading-relaxed mb-10 text-lg">
+                        Our team of highly seasoned stylists and aestheticians are committed to delivering the highest quality treatments. We believe every individual is unique, and so is our approach to your hair, skin, and wellness.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-salon-100 flex items-center justify-center text-salon-400">
+                                <i class="fas fa-check text-xs"></i>
+                            </div>
+                            <span class="text-salon-900 font-medium">15+ Years of Industry Expertise</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-salon-100 flex items-center justify-center text-salon-400">
+                                <i class="fas fa-check text-xs"></i>
+                            </div>
+                            <span class="text-salon-900 font-medium">Premium Quality Products</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-salon-100 flex items-center justify-center text-salon-400">
+                                <i class="fas fa-check text-xs"></i>
+                            </div>
+                            <span class="text-salon-900 font-medium">Hygienic & Relaxing Ambiance</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-salon-100 flex items-center justify-center text-salon-400">
+                                <i class="fas fa-check text-xs"></i>
+                            </div>
+                            <span class="text-salon-900 font-medium">Highly Rated in Narhe & Nanded City</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://wa.me/9107887881301" target="_blank" class="inline-flex items-center gap-2 px-8 py-4 bg-salon-900 text-white hover:bg-salon-800 rounded-full transition-colors duration-300 font-medium shadow-md">
+                        Get in Touch <i class="fas fa-arrow-right text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section id="portfolio" class="py-24 bg-salon-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-up">
+                <span class="text-salon-400 font-medium tracking-wider uppercase text-sm mb-2 block">Our Masterpieces</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-salon-900 mb-4">Portfolio <span class="italic text-salon-400">Gallery</span></h2>
+                <p class="text-salon-800 max-w-2xl mx-auto font-light leading-relaxed">A glimpse into our world of beauty transformations.</p>
+            </div>
+
+            <!-- CSS Grid Masonry approximation -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 fade-up">
+                <div class="overflow-hidden rounded-xl h-64 md:h-80 group relative">
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f10d5e43?auto=format&fit=crop&q=80&w=800" alt="Beautiful Hair Color" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-xl h-64 md:h-80 md:row-span-2 md:h-auto group relative">
+                    <img src="https://images.unsplash.com/photo-1494597564530-871f2b93ac55?auto=format&fit=crop&q=80&w=800" alt="Bridal Look" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-xl h-64 md:h-80 group relative">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=800" alt="Nail Art & Spa" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-xl h-64 md:h-80 group relative">
+                    <img src="https://images.unsplash.com/photo-1516975080649-44613c2da970?auto=format&fit=crop&q=80&w=800" alt="Skincare Glow" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-xl h-64 md:h-80 group relative">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=800" alt="Perfect Haircut" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Location & Details -->
+                <div class="fade-up">
+                    <span class="text-salon-400 font-medium tracking-wider uppercase text-sm mb-3 block">Reach Out</span>
+                    <h2 class="font-serif text-4xl md:text-5xl text-salon-900 mb-8 leading-tight">Visit Us in <span class="italic text-salon-400">Narhe</span></h2>
+                    <p class="text-salon-800 font-light leading-relaxed mb-10 text-lg">
+                        Ready to elevate your beauty experience? We are located centrally to serve you seamlessly. Drop by or book an appointment online via WhatsApp for instant confirmation.
+                    </p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-5 group">
+                            <div class="w-14 h-14 rounded-full bg-salon-50 flex items-center justify-center text-salon-400 group-hover:bg-salon-400 group-hover:text-white transition-colors duration-300 shrink-0 shadow-sm">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif text-xl text-salon-900 mb-1">Our Location</h4>
+                                <p class="text-salon-800 font-light">Narhe, Pune, Maharashtra<br>(Serving nearby areas like Nanded City)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-5 group">
+                            <div class="w-14 h-14 rounded-full bg-salon-50 flex items-center justify-center text-salon-400 group-hover:bg-salon-400 group-hover:text-white transition-colors duration-300 shrink-0 shadow-sm">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif text-xl text-salon-900 mb-1">Call Us</h4>
+                                <a href="tel:07887881301" class="text-salon-800 font-light hover:text-salon-400 transition-colors">07887881301</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5 group">
+                            <div class="w-14 h-14 rounded-full bg-green-50 flex items-center justify-center text-green-500 group-hover:bg-green-500 group-hover:text-white transition-colors duration-300 shrink-0 shadow-sm">
+                                <i class="fab fa-whatsapp text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif text-xl text-salon-900 mb-1">WhatsApp Us</h4>
+                                <a href="https://wa.me/9107887881301" target="_blank" class="text-salon-800 font-light hover:text-green-500 transition-colors">+91 07887881301</a><br>
+                                <span class="text-sm font-light text-salon-500 italic">Instant response for bookings</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Inquiry Form -->
+                <div class="bg-salon-50 rounded-3xl p-8 md:p-12 shadow-[0_10px_40px_rgba(0,0,0,0.04)] fade-up" style="transition-delay: 200ms;">
+                    <h3 class="font-serif text-3xl text-salon-900 mb-2">Book an Appointment</h3>
+                    <p class="text-salon-800 font-light mb-8">Fill out the form below. We will handle the booking seamlessly through WhatsApp.</p>
+                    
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-salon-900 mb-2">Full Name</label>
+                            <input type="text" id="name" required class="w-full bg-white border border-salon-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-salon-400 focus:border-transparent transition-all font-light" placeholder="Jane Doe">
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-salon-900 mb-2">Phone Number</label>
+                                <input type="tel" id="phone" required class="w-full bg-white border border-salon-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-salon-400 focus:border-transparent transition-all font-light" placeholder="+91 98765 43210">
+                            </div>
+                            <div>
+                                <label for="service" class="block text-sm font-medium text-salon-900 mb-2">Service Required</label>
+                                <select id="service" class="w-full bg-white border border-salon-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-salon-400 focus:border-transparent transition-all font-light text-salon-800 appearance-none">
+                                    <option value="" disabled selected>Select a Service</option>
+                                    <option value="Haircut & Styling">Haircut & Styling</option>
+                                    <option value="Skin Treatments">Skin Treatments</option>
+                                    <option value="Luxury Facial">Luxury Facial</option>
+                                    <option value="Bridal Makeup">Bridal Makeup</option>
+                                    <option value="Other">Other Query</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-salon-900 mb-2">Message (Optional)</label>
+                            <textarea id="message" rows="3" class="w-full bg-white border border-salon-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-salon-400 focus:border-transparent transition-all font-light resize-none" placeholder="Is there a specific date/time you prefer?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-salon-400 hover:bg-salon-500 text-white font-medium py-4 rounded-xl transition-colors duration-300 shadow-lg flex justify-center items-center gap-2">
+                            <i class="fab fa-whatsapp text-xl"></i> Send to WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-salon-900 text-white pt-20 pb-10 border-t border-salon-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-12 mb-16 border-b border-salon-800/50 pb-16">
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <a href="#" class="font-serif text-3xl font-bold tracking-wide text-white mb-6 inline-block">
+                        Miracle <span class="text-salon-400 font-light italic">Salon</span>
+                    </a>
+                    <p class="text-white/70 font-light leading-relaxed mb-6">Experience ultimate luxury and care at Narhe's highly rated beauty destination.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-salon-400 hover:border-transparent transition-all duration-300"><i class="fab fa-facebook-f text-sm"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-salon-400 hover:border-transparent transition-all duration-300"><i class="fab fa-instagram text-sm"></i></a>
+                        <a href="https://wa.me/9107887881301" target="_blank" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-salon-400 hover:border-transparent transition-all duration-300"><i class="fab fa-whatsapp text-sm"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="font-serif text-xl mb-6 text-white">Quick Links</h4>
+                    <ul class="space-y-3 font-light text-white/70">
+                        <li><a href="#home" class="hover:text-salon-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-salon-400 transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-salon-400 transition-colors">Our Services</a></li>
+                        <li><a href="#portfolio" class="hover:text-salon-400 transition-colors">Portfolio</a></li>
+                        <li><a href="#contact" class="hover:text-salon-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-serif text-xl mb-6 text-white">Our Services</h4>
+                    <ul class="space-y-3 font-light text-white/70">
+                        <li><a href="#" class="hover:text-salon-400 transition-colors">Hair Cutting & Styling</a></li>
+                        <li><a href="#" class="hover:text-salon-400 transition-colors">Advanced Skincare</a></li>
+                        <li><a href="#" class="hover:text-salon-400 transition-colors">Bridal Makeovers</a></li>
+                        <li><a href="#" class="hover:text-salon-400 transition-colors">Luxury Facials</a></li>
+                        <li><a href="#" class="hover:text-salon-400 transition-colors">Spa & Relaxation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Details -->
+                <div>
+                    <h4 class="font-serif text-xl mb-6 text-white">Contact Info</h4>
+                    <ul class="space-y-4 font-light text-white/70">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt mt-1.5 text-salon-400"></i>
+                            <span>Narhe, Pune, <br> Maharashtra, India.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-salon-400"></i>
+                            <a href="tel:07887881301" class="hover:text-salon-400 transition-colors">07887881301</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="flex flex-col md:flex-row justify-between items-center text-white/50 text-sm font-light">
+                <p>&copy; 2024 Miracle Beauty Salon. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 flex gap-6">
+                    <a href="#" class="hover:text-salon-400 transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-salon-400 transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
